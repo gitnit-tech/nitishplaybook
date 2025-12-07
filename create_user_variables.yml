@@ -1,0 +1,13 @@
+---
+- name: My Test Playbook
+  hosts: webservers
+  become: true
+
+  vars:
+    user: Mohan
+
+  tasks:
+  - name: creating user {{user}}
+    user:
+      name: "{{user}}"
+
